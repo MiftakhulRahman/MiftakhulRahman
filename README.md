@@ -48,8 +48,8 @@
 <br />
 
 <div align="center">
-  <!-- Activity Graph (Tema Terang) -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MiftakhulRahman&bg_color=ffffff&color=24292f&line=0969da&point=24292f&area=true&area_color=ddf4ff&hide_border=false&radius=6" width="95%" alt="GitHub Activity Graph" />
+  <!-- Contribution Graph (Tema Terang) -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MiftakhulRahman&theme=default" width="555" alt="GitHub Contribution Graph" />
 </div>
 
 ---
